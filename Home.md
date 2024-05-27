@@ -1,10 +1,11 @@
 # Welcome to the Personalities_Files wiki!
 
-This is mainly some Dev overview stuff so if you are just a player you don't have to worry about this stuff!
+This is mainly some Developer stuff so if you are just a player you don't have to worry about this stuff!
 
 # Pages
-**File Management** [link](https://github.com/mahikotahi/Personalities_Files/wiki/File-Management)
 
-**Code Management** [link]()
+[**Code Management**](https://github.com/mahikotahi/Personalities_Files/wiki/Code-Management)
 
-**Devlog Management** [link]()
+[**Devlog Management**]()
+
+[**File Management**](https://github.com/mahikotahi/Personalities_Files/wiki/File-Management)
