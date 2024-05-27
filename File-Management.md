@@ -1,4 +1,4 @@
-# File Management
+# Info
 it should be pretty easy to find files in the game, so if you are having problems finding a file then it is extremely recommended you rename some things.
 
 # Examples
